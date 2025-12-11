@@ -1,0 +1,17 @@
+   
+ {% extends 'main/base.html' %}
+
+{% block content %}
+
+    <h2 class="text-center">📘 Book Details</h2>
+
+    <div class="card" style="width: 18rem;">
+  <img src="{{ book.image.url}}" class="card-img-top" alt="Image">
+  <div class="card-body">
+    <p class="card-text">{{book.title}}</p>
+    <p>{{ book.price }}</p>
+    <p>{{ book.author }}</p>
+  </div>  
+</div>
+
+{% endblock %}

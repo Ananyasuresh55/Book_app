@@ -1,0 +1,10 @@
+{% extends 'main/base.html'%}
+{% load static %}
+{% block content %}
+<body>
+    <p>This is User view Welcome {{user_name}}</p>
+    <a href="{% url 'logout' %}" class="btn btn-primary w-100 mb-3">Logout</a>
+    </body>
+
+{% endblock%}
+
